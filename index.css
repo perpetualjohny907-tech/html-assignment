@@ -1,0 +1,15 @@
+h1{
+    background-color: #bd1515;
+    font-size: 2em;
+    text-align: center;
+}h1{
+    text-align: center;
+}
+ul li a {
+    text-decoration: none;
+
+}
+ul li {
+    display: inline-block;
+    padding:30px
+}

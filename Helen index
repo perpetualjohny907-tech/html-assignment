@@ -1,0 +1,68 @@
+<DOCTYPE html>
+<html>
+<head>
+    <title>Delicious Bite Menu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #ff6f61;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            margin: 0;
+        }
+        .menu-section {
+            padding: 20px;
+        }
+        .menu-item {
+            border-bottom: 1px solid #ddd;
+            padding: 10px 0;
+        }
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+        .menu-item h2 {
+            margin: 0;
+            font-size: 1.2em;
+        }
+        .menu-item p {
+            margin: 5px 0 0 0;
+            color: #555;
+        }
+            
+ </style>
+</head>
+<body>
+     <h1>Delicious Bite Menu</h1>
+     <p>Welcome to our delicious menu! Here's what we have for you today.</p>
+     <p>Appetizers</p>
+     <ul> 
+        <li><b>Salad</b> -Crispy lettuce with ranch dressing</li>
+        <li><b>Tomato Soup</b> -Freshly made with basil</li>
+        <li><b>Garlic Bread</b> -Toasted with fresh garlic and herbs</li>
+     </ul>
+
+     <h2>Main Courses</h2>
+        <ul>
+            <li><b>Grilled Chicken</b> -Served with steamed vegetables</li>
+            <li><b>Spaghetti Bolognese</b> -Classic Italian pasta dish</li>
+            <li><b>Vegetable Stir Fry</b> -Fresh vegetables sautéed in soy sauce</li>
+        </ul>
+        
+        <h2>Desserts</h2>
+        <ul>
+            <li><b>Chocolate Cake</b> -Rich and moist with a chocolate ganache topping</li>
+            <li><b>Strawberry Shortcake</b> -Fresh strawberries with a light whipped cream topping</li>
+        </ul>
+
+        <hr>
+        <p><a href="https://www.instagram.com/deliciousbite" target="_blank">Follow us on Instagram</a> | <a href="mailto:info@deliciousbite.com">Contact Us</a></p>
+</body>
+</html>

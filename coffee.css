@@ -1,0 +1,83 @@
+* { margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: Arial, sans-serif; }
+
+body {
+  width: 100%;
+  background: url(background.jpg);
+  position: absolute;
+  top: 0;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.navbar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 30px;
+  padding: 20px 60px;
+  margin-top: 50px;
+  text-align: center;
+}
+.navbar a { color: black; 
+  text-decoration: none; }
+
+  
+
+.container {
+  display: flex;
+  align-items: center; 
+  justify-content: space-between;
+  min-height: 100vh;
+  padding: 0 60px;
+  overflow: hidden;
+  position: relative;
+  justify-content: end;
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+}
+
+.left { width: 45%; }
+.left h1 { font-size: 60px; color: #FFD700; 
+  margin-bottom: 15px; }
+.left h3 { font-size: 24px; color: #D4A373;
+   margin-bottom: 15px; }
+.left p { font-size: 18px;
+   line-height: 1.5; }
+
+.right {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.side-photo {
+  width: 100%;
+  height: auto; /* THIS FIXES THE CROP */
+  border-radius: 20px;
+}
+
+.hire {
+  /* background-color: #1a120b; */
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+.hire h2 { font-size: 40px; 
+  color: #D4A373; 
+  margin-bottom: 15px; 
+}
+
+.hire .btn {
+  background: blue;
+  color: ;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 10px;
+}

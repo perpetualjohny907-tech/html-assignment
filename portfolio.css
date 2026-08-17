@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    width: 100;
+    background: url(wite.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    position: relative;
+    font-family: sans-serif;
+}
+
+.navbar{
+    width: 86;
+    display: flex;
+    margin: auto;
+    padding: 15px 0;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar .logo{
+    width: 100;
+    cursor: pointer;
+    margin-top: -8;
+    margin-right: -8;
+}
+
+ul{
+    margin-top: -4%;
+}
+
+ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 10px 16px;
+}
+
+ul li a{
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    color: brown;
+    margin-top: -3%;
+    transition: .4s ease;
+}
+
+ul li a:hover{
+    color: aliceblue;
+
+}
+
+.infor{
+    margin-left: 2%;
+    margin-top: 10%;
+}
+
+.infor h1{
+    font-size: 65px;
+    color: black;
+}
+
+.infor h3{
+    font-size: 18px;
+    letter-spacing: 1px;
+    line-height: 24px;
+}
+
+body{
+    font-family: arial, sans-serif;
+    background: #f5f5f5; 
+}
+
+.pink-text{
+    color: #ff2e88; 
+    font-weight: bold;
+}
+
+.big-text{
+    font-size: 48px;
+    display: block;
+    margin: 10px 0;
+}
+
+nav a{
+    color: #ff2e88;
+    text-decoration: none;
+    margin-left: 20px;
+
+}
+
+.btn-hire{
+    background: #ff2e88;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+.btn-hire:hover{
+    background: blueviolet;
+}
+
+.info a{
+    text-decoration: none;
+    color: azure;
+    background-color: black;
+    margin: 26px 0;
+    padding: 10px 18px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+.info a:hover{
+    background-color: darkgrey;
+
+}
+
+.image{
+    width: 30%;
+    height: 60%;
+    position: absolute;
+    right: 100px;
+    bottom: 0;
+}
+
+.image img{
+    position: absolute;
+    height: 140%;
+    left: 40%;
+    transform: translate(-50%);
+    bottom: 0;
+    
+}
+
+
+
